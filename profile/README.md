@@ -2,8 +2,6 @@
 
 Cloudbasierte Unternehmenssoftware aus Wien.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
 ## Produkte
 
 | Produkt | Wofür |
